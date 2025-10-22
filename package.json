@@ -1,0 +1,17 @@
+{
+  "name": "mini-notes-app",
+  "version": "1.0.0",
+  "description": "A clean, simple, and functional note-taking application",
+  "scripts": {
+    "start": "python3 -m http.server 8000 || python -m http.server 8000",
+    "dev": "python3 -m http.server 8000 || python -m http.server 8000"
+  },
+  "keywords": [
+    "notes",
+    "note-taking",
+    "vanilla-js",
+    "local-storage"
+  ],
+  "author": "Built with Claude Code",
+  "license": "MIT"
+}

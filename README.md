@@ -19,8 +19,9 @@ A clean, simple, and functional note-taking application built with vanilla HTML,
 
 No installation or build process required! Just a modern web browser.
 
-### Running the App
+### Running the App Locally
 
+**Option 1: Quick Start (No Server)**
 1. Clone this repository:
    ```bash
    git clone <repository-url>
@@ -29,12 +30,32 @@ No installation or build process required! Just a modern web browser.
 
 2. Open `index.html` in your web browser:
    - Double-click the `index.html` file, or
-   - Right-click and select "Open with" your preferred browser, or
-   - Use a local server (optional):
-     ```bash
-     python -m http.server 8000
-     # Then navigate to http://localhost:8000
-     ```
+   - Right-click and select "Open with" your preferred browser
+
+**Option 2: Using NPM/Python Server (Recommended)**
+1. Clone and navigate to the repository
+2. Run the development server:
+   ```bash
+   npm start
+   # Or manually:
+   python -m http.server 8000
+   ```
+3. Open your browser to `http://localhost:8000`
+
+### Deploy with GitHub Actions
+
+This project includes a GitHub Actions workflow that automatically deploys the app to GitHub Pages.
+
+**To deploy:**
+1. Go to your GitHub repository
+2. Navigate to **Settings > Pages**
+3. Under "Build and deployment", select **GitHub Actions** as the source
+4. Go to the **Actions** tab
+5. Click on "Deploy Mini Notes App" workflow
+6. Click **Run workflow** button
+7. Your app will be live at `https://your-username.github.io/Mini-Notes-App-CC-/`
+
+The workflow also runs automatically when you push to the main/master branch.
 
 ## Usage
 
@@ -60,10 +81,14 @@ No installation or build process required! Just a modern web browser.
 
 ```
 Mini-Notes-App-CC-/
-├── index.html      # Main HTML structure
-├── styles.css      # All styling and responsive design
-├── app.js          # Application logic and functionality
-└── README.md       # This file
+├── .github/
+│   └── workflows/
+│       └── deploy.yml    # GitHub Actions deployment workflow
+├── index.html            # Main HTML structure
+├── styles.css            # All styling and responsive design
+├── app.js                # Application logic and functionality
+├── package.json          # NPM scripts for local development
+└── README.md             # This file
 ```
 
 ## Technical Details
